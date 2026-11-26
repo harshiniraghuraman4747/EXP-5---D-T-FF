@@ -158,6 +158,7 @@ The waveform should agree with the truth table.
 
 
 
+
 The D Flip-Flop and T Flip-Flop were realized using Verilog HDL:
 
 Q(next) = D   (D Flip-Flop)
